@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/images/logo_icon/logo.svg" width="200" alt="Zuum Logo">
-</p>
-
 # Zuum - Web Hosting Control Panel
 
 Zuum is a comprehensive web hosting control panel built with [Laravel](https://laravel.com). It provides a unified platform for managing hosting services, domains, billing, and customer accounts through a single interface.
