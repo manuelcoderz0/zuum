@@ -1,0 +1,112 @@
+@import 'tailwindcss';
+
+/* Preline UI */
+@source "../../node_modules/preline/dist/*.js";
+@import "../../node_modules/preline/variants.css";
+
+@plugin "@tailwindcss/forms";
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.svelte';
+@source '../**/*.js';
+
+
+@font-face {
+    font-family: 'Coolvetica';
+    src: url('../fonts/coolvetica.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'SpaceGrotesk';
+    src: url('../fonts/spacegrotesk.otf') format('opentype');
+}
+
+@layer theme, base, components, utilities;
+
+@layer theme {
+    :root, :host {
+        --font-sans: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
+        --font-serif: 'Space Grotesk', ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+        --font-mono: 'Coolvetica', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+
+        font-synthesis: weight style;
+        text-rendering: optimizeLegibility;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        -webkit-text-size-adjust: 100%;
+    }
+}
+
+@layer base {
+    html {
+        -ms-overflow-style: none; /* IE & Edge */
+        scrollbar-width: none !important; /* Firefox */
+    }
+
+    /* Hide scrollbar globally for all elements */
+    * {
+        -ms-overflow-style: none; /* IE & Edge */
+        scrollbar-width: none; /* Firefox */
+    }
+
+    *::-webkit-scrollbar {
+        display: none; /* Chrome, Safari, Opera */
+    }
+
+    body {
+        font-family: 'SpaceGrotesk', ui-sans-serif, system-ui, sans-serif;
+        background-color: #f3f3f9;
+        color: #1a1a1a;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+        font-family: 'Coolvetica', sans-serif;
+        color: #111827; /* slate-900 */
+      
+        line-height: 1.4;
+        letter-spacing: 1.2px;
+    }
+
+    .container {
+        @apply mx-auto px-4 md:px-[40px];
+    }
+}
+
+@layer utilities {
+    .text-xxs {
+        font-size: 0.625rem; /* 10px */
+    }
+
+    .slim {
+        /* Colors */
+        --ss-primary-color: #4855DC;
+        --ss-bg-color: #ffffff;
+        --ss-font-color: #4d4d4d;
+        --ss-border-color: #dcdee2;
+        --ss-highlight-color: #fffb8c;
+        --ss-focus-color: none;
+        --ss-success-color: #00b755;
+        --ss-error-color: #dc3545;
+        --ss-border-radius: 4px;
+
+        /* Heights */
+        --ss-main-height: 40px;
+        --ss-search-height: 40px;
+        --ss-option-height: auto;
+        --ss-content-height: 300px;
+
+        /* Spacing */
+        --ss-spacing-l: 9px;
+        --ss-spacing-m: 7px;
+        --ss-spacing-s: 5px;
+
+        /* Other Properties */
+        --ss-border-radius: 4px;
+        --ss-animation-timing: 0s;
+    }
+
+}
+
+@custom-variant hover (&:hover);

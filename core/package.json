@@ -1,0 +1,41 @@
+{
+    "$schema": "https://json.schemastore.org/package.json",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "build": "vite build",
+        "dev": "vite"
+    },
+    "devDependencies": {
+        "@sveltejs/vite-plugin-svelte": "^6.2.1",
+        "@tailwindcss/forms": "^0.5.10",
+        "@tailwindcss/vite": "^4.0.0",
+        "axios": "^1.11.0",
+        "concurrently": "^9.0.1",
+        "laravel-vite-plugin": "^2.0.0",
+        "svelte-turnstile": "^0.11.0",
+        "tailwindcss": "^4.1.14",
+        "vite": "^7.0.7"
+    },
+    "dependencies": {
+        "@dicebear/collection": "^9.2.4",
+        "@dicebear/core": "^9.2.4",
+        "@floating-ui/dom": "^1.7.4",
+        "@inertiajs/core": "^2.2.8",
+        "@inertiajs/svelte": "^2.2.8",
+        "@preline/tooltip": "^3.2.3",
+        "@tailwindplus/elements": "^1.0.17",
+        "apexcharts": "^5.3.5",
+        "choices.js": "^11.1.0",
+        "html2pdf.js": "^0.12.1",
+        "izitoast": "^1.4.0",
+        "jquery": "^3.7.1",
+        "litepicker": "^2.0.12",
+        "luxon": "^3.7.2",
+        "preline": "^3.2.3",
+        "slim-select": "^3.0.6",
+        "slugify": "^1.6.6",
+        "suneditor": "^2.47.8",
+        "svelte": "^5.0.0-next.272"
+    }
+}

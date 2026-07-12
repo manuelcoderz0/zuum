@@ -1,0 +1,21 @@
+<svg width="70px" height="70px" viewBox="0 0 170 170" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <path d="M150 0C161.047 0 170 8.9528 170 20L170 150C170 161.047 161.047 170 150 170L20 170C8.9528 170 0 161.047 0 150L0 20C0 8.9528 8.9528 0 20 0L150 0Z" id="path_1" />
+    <clipPath id="clip_1">
+      <use xlink:href="#path_1" />
+    </clipPath>
+  </defs>
+  <g id="Group">
+    <g id="Rectangle">
+      <use stroke="none" fill="#0B65C2" xlink:href="#path_1" />
+      <g clip-path="url(#clip_1)">
+        <use xlink:href="#path_1" fill="none" stroke="#808080" stroke-width="2" />
+      </g>
+    </g>
+    <g id="LinkedInOriginal" fill-opacity="1" transform="translate(28 25)">
+      <path d="M120 0L120 0L120 120L0 120L0 0L120 0Z" id="LinkedInOriginal" fill="#0B65C2" stroke="none" />
+      <path d="M21.1111 110L98.8889 110C105.025 110 110 105.025 110 98.8889L110 21.1111C110 14.9746 105.025 10 98.8889 10L21.1111 10C14.9746 10 10 14.9746 10 21.1111L10 98.8889C10 105.025 14.9746 110 21.1111 110Z" id="Shape" fill="#0B65C2" stroke="none" />
+      <path d="M95 95L80.6172 95L80.6172 70.5029C80.6172 63.7864 78.0651 60.033 72.749 60.033C66.9658 60.033 63.9443 63.939 63.9443 70.5029L63.9443 95L50.0833 95L50.0833 48.3333L63.9443 48.3333L63.9443 54.6193C63.9443 54.6193 68.112 46.9076 78.015 46.9076C87.9134 46.9076 95 52.9522 95 65.4536L95 95ZM33.5472 42.2227C28.8258 42.2227 25 38.3668 25 33.6114C25 28.8559 28.8258 25 33.5472 25C38.2686 25 42.0921 28.8559 42.0921 33.6114C42.0921 38.3668 38.2686 42.2227 33.5472 42.2227ZM26.39 95L40.8434 95L40.8434 48.3333L26.39 48.3333L26.39 95Z" id="Shape" fill="#FFFFFF" fill-rule="evenodd" stroke="none" />
+    </g>
+  </g>
+</svg>
